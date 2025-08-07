@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background: #222;
+    padding: 15px 0;
+    color: white;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+.hero {
+    background: #444;
+    color: white;
+    padding: 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.img img {
+    width: 180px;
+    height: 180px;
+    align-items: right;
+    display: block;
+    margin: 10px auto;
+    transition: all 2s linear 0s;
+    object-fit: fill;
+    border-radius: 50%;
+   
+}
+
+.img img:hover {
+    transform: scale(1.05);
+}
+
+.btn {
+    display: inline-block;
+    background: #00bfff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #009acc;
+}
+
+/*About*/
+
+.about {
+    background: white;
+    padding: 60px 0;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-img img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.about-text h2 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+
+/* Skills */
+
+.skills {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f9f9f9;
+}
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+.skills li {
+    background: #007BFF;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+/* Projects */
+
+#works {
+    text-align: center;
+    padding: 40px 20px;
+}
+#works div {
+    background: #f0f0f0;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 8px;
+}
+#works h3 {
+    color: #007BFF;
+    margin-bottom: 10px;
+}
+
+/* Resume Section */
+
+.resume {
+    background: gray;
+    padding: 50px 0;
+    text-align: center;
+    display: flex;
+}
+
+.resume h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.resume p {
+    margin-bottom: 20px;
+}
+
+/* Contact Section */
+
+.contact {
+    background: #fff;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 5px 0;
+}
+
+/* Footer */
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 0.9rem;
+}
+
+@media ( max-width: 900px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .image img {
+        width: 180px;
+        margin-top: 20px;
+    }
+}
